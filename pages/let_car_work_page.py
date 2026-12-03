@@ -40,7 +40,7 @@ class LetCarWorkPage:
         self.driver.find_element(*self.MAKE_FIELD)
 
     def is_there_model_field(self):
-        self.driver.find_element(*self.MAKE_FIELD)
+        self.driver.find_element(*self.MODEL_FIELD)
 
     def is_there_year_field(self):
         self.driver.find_element(*self.YEAR_FIELD)
